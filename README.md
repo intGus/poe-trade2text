@@ -35,7 +35,7 @@ You can install the extension directly from the [Chrome Web Store](https://chrom
 ## Usage
 
 1. **Navigate to the Path of Exile Trade Website**:
-   - Go to the official Path of Exile trade website (https://www.pathofexile.com/trade2).
+   - Go to the official Path of Exile 2 trade website, either https://www.pathofexile.com/trade2 or https://pathofexile2.com/trade.
 
 2. **Locate the Export Button**:
    - After the search results load, each item card will have an "Export" button added.
