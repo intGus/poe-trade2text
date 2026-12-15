@@ -15,3 +15,13 @@
 .export-icon:hover {
   background-color: #45a049;
 }
+
+/* Center the button under the item icon. pathofexile2.com/trade lays out the
+   .left column differently from pathofexile.com/trade2, so an inline button
+   ended up off-center there. A block with auto side margins centers in both
+   (normal flow or flex column). */
+.left > .export-icon {
+  display: block;
+  width: fit-content;
+  margin: 4px auto 2px;
+}
