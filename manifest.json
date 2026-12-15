@@ -1,18 +1,20 @@
 {
   "manifest_version": 3,
   "name": "PoE2 Trade Item Exporter",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "Adds the ability to export the PoE2 trade items to plain text.",
   "permissions": [
   ],
   "host_permissions": [
     "https://*.pathofexile.com/*",
+    "https://*.pathofexile2.com/*",
     "https://poe.game.daum.net/*"
   ],
   "content_scripts": [
     {
       "matches": [
         "https://*.pathofexile.com/trade2*",
+        "https://*.pathofexile2.com/trade*",
         "https://poe.game.daum.net/trade2*"
       ],
       "js": [
